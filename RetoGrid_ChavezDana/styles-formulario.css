@@ -1,0 +1,88 @@
+:root{
+    --background: #2B2D42;
+    --hot-pink: #F51AA4;
+    --orchid: #E07BE0;
+    --flamingo: #FC6471;
+    --turquoise: #55D6BE;
+    --ultra-violet: #694ABF;
+    --salmon: #FFA5AB;
+}
+
+body{
+    background-color: var(--background);
+}
+
+.grid-formulario{
+    display: grid;
+    width: 50%;
+    margin: 5px;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: 4em 4em 10em 10em 4em;
+    gap: 10px;
+
+    align-self: center;
+    justify-self: center;
+}
+
+h2{
+    align-self: center;
+    justify-self: center;
+    color: #FFFFFF;
+    font-family: Verdana;
+}
+
+.header{
+    grid-area: 1 / 1 / 2 / 3;
+    align-content: center;
+}
+
+.navigation{
+    grid-area: 2 / 1 / 3 / 3;
+    align-content: center;
+}
+
+.aside{
+    grid-area: 3 / 1 / 5 / 2;
+    align-content: center;
+}
+
+.content{
+    grid-area: 3 / 2 / 4 / 3;
+    align-content: center;
+}
+
+.section{
+    grid-area: 4 / 2 / 5 / 3;
+    align-content: center;
+}
+
+.footer{
+    grid-area: 5 / 1 / 6 / 3;
+    align-content: center;
+}
+
+/* colors classes */
+
+.hot-pink{
+    background-color: var(--hot-pink);
+}
+
+.orchid{
+    background-color: var(--orchid);
+}
+
+.flamingo{
+    background-color: var(--flamingo);
+}
+
+.turquoise{
+    background-color: var(--turquoise);
+}
+
+.ultra-violet{
+    background-color: var(--ultra-violet);
+}
+
+.salmon{
+    background-color: var(--salmon);
+}
